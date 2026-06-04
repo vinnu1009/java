@@ -2,6 +2,7 @@ package com.starhealth.user.vo;
 
 import com.starhealth.user.entity.User;
 
+
 import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;

@@ -6,6 +6,8 @@ import org.springframework.stereotype.Component;
 public class Customer {
 	
 	
+	
+	
 		private  int cid;
 		private String cname;
 		public int getCid() {

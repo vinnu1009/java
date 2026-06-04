@@ -33,6 +33,7 @@ public class UserRestController {
 	Logger logger = LoggerFactory.getLogger(UserRestController.class);
 
 	@PostMapping("/registration/new")
+	
 	public String addNewUser(@RequestBody UserInfo userInfo) {
 		return service.addUser(userInfo);
 	}

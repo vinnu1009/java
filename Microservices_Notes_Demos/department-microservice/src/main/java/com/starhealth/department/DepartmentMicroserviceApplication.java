@@ -11,9 +11,4 @@ public class DepartmentMicroserviceApplication {
 		SpringApplication.run(DepartmentMicroserviceApplication.class, args);
 	}
 	
-	
-	
-	
-	
-
 }
